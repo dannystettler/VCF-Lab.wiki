@@ -1,6 +1,6 @@
 There are several ways for hosting a Offline Depot. My preferred way is to use my Synology for it. It will be a HTTP Depot.
 
-### Setting up Synology Depot
+# Setting up Synology Depot
 
 - Install and start *Web Station Package*
   
@@ -16,15 +16,15 @@ There are several ways for hosting a Offline Depot. My preferred way is to use m
   - Portal type: *Port-based*
   - Port: HTTP: (free portnumber -> e.g 9100)
 
-### Disable HTTP Range Requests
+# Disable HTTP Range Requests
 Since VCF 9.1 retrieving data from the Depot requires to deactivate "HTTP Range Request". 
 
-#### 1. SSH into Syno and switch to root provileges
+## 1. SSH into Syno and switch to root provileges
 ```
 ssh <adminaccount>@<syno-ip>
 sudo su -
 ```
-#### 2. Find Web Portal configuration file 
+## 2. Find Web Portal configuration file 
 
 ```
 cd /usr/local/etc/nginx/sites-available
@@ -33,7 +33,7 @@ grep <port number of webservice> *
 <img width="873" height="125" alt="image" src="https://github.com/user-attachments/assets/06851a1f-825a-476e-b8be-e40fdc82928f" />
 
 
-#### 3. Retrieve content of file (*.w3conf)
+## 3. Retrieve content of file (*.w3conf)
 
 ```  cat <file name>  ```
 
@@ -42,7 +42,7 @@ and look for the very last include statement, which in my example is:
 
 
 
-#### 4. Retrieve path to the configuration file which needs to be created and modified
+## 4. Retrieve path to the configuration file which needs to be created and modified
 
 ```  cat ./../<path from file>  ```
 
@@ -51,7 +51,7 @@ and look for the very last include statement, which in my example is:
 This path is now the location the new configuration file needs to be created and modified
 
 
-#### 5. Create Parent Diretory and user.conf file
+## 5. Create Parent Diretory and user.conf file
 
 ```
 mkdir -p /usr/local/etc/nginx/conf.d/<parentdirectory>
@@ -80,11 +80,11 @@ location /PROD/ {
 
 remember to save the file with ``` ESC :wq  ```
 
-#### 6: Run the following command to verify that our configuration file is correct:
+## 6: Run the following command to verify that our configuration file is correct:
 
 ```  nginx -t  ```
 
-#### 7. Restart Nginx backend
+## 7. Restart Nginx backend
 
 ```  synosystemctl restart nginx  ```
 
