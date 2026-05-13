@@ -15,7 +15,8 @@ systemctl restart lcm
 
 
 # Monitoring a Deployment
-
+The deployment of a VCF Environment is a multi-hour procedure with a lot of activities under the hood. To monitor the deployment the logfile is available in the VCF Installer appliance (and later in the process also on the SDDC Manager applicance). SSH into the appliance with ```ssh vcf@<vcf_installer-appliance> ```and 
+run
 
 ``` tail -f /var/log/vmware/vcf/domainmanager/domainmanager.log ```
 
