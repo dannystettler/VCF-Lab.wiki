@@ -1,4 +1,4 @@
-### Prerequisites
+# Prerequisites
 
 Network:
 - Jumbo frames: enabled
@@ -12,7 +12,7 @@ Host running the nested ESX VMs must have:
   - MAC address changes: Accept
   - Forged transmits: Accept
 
-### Create VM Object
+# Create VM Object
 - Guest OS: Other - VMware ESXi 8.0 or later
 - CPU: 12
   - Hardware virtualization: activate Expose hardware assisted virtualization to the guest OS
