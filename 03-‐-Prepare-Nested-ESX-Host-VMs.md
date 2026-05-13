@@ -19,7 +19,7 @@ Host running the nested ESX VMs must have:
 - Memory: 96 GB
 - Harddisk:
   - Disk1: 32 GB (thin)
-  - Disk2: 900 GB (thin)
+  - Disk2: 900 GB (thin) / 1500 GB (thin when VCFA will be installed)
 - Network:
   - Nic1: Trunk Portgroup (4095)
   - Nic2: Trunk Portgroup (4095)
