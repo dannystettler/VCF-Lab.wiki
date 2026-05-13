@@ -26,19 +26,19 @@ Host running the nested ESX VMs must have:
 - CD/DVD Drive: Datastore ISO with desired version of ESXi Build
   - use the file from the Depot located /PROD/COMP/ESX_HOST/VMware-VMvisor-Installer-9.x.y.z.aaaaaaa.iso
 
-### Base configuration of ESXi on console
+## Base configuration of ESXi on console
 
 - configure static IP address
 - configure name with FQDN
 - configure DNS Servers and DNS suffix
 - activate SSH
 
-### Configure NTP using Webclient
+## Configure NTP using Webclient
 
 <img width="1540" height="707" alt="image" src="https://github.com/user-attachments/assets/e1b84ae8-04d1-4a22-a691-0cfa354f04c0" />
 
 
-### Transfer VIB for VSAN ESA mockup
+## Transfer VIB for VSAN ESA mockup
 When you need to cheat the VCF System because you don't have a certified VSAN ESA Node there are a few options. In the past this was achieved by installing a small VIB on every host to satisfy the compatibility checks. The latest option is to configure the VCF installer or the SDDC Manager to skip these tests. (see https://williamlam.com/2025/09/enhancement-in-vcf-9-0-1-to-bypass-vsan-esa-hcl-host-commission-10gbe-nic-check.html)
 
 However, I'm still a fan to just installing the VIB, so I just stick with this solution for the moment. The procedure is quite simple. Transfer the VIB to the host ans install it with a SSH session. done.
@@ -46,7 +46,7 @@ Use this file: [https://github.com/dannystettler/VCF-Lab/blob/main/nested-vsan-e
 
 ```   scp nested-vsan-esa-mock-hw.vib root@<esx-host-ip>:/tmp   ```
 
-### SSH into host to install VIB, recreate the server certificate and perform a final reboot 
+## SSH into host to install VIB, recreate the server certificate and perform a final reboot 
 Login with root into ESX and perform the following commands
 
 ```
