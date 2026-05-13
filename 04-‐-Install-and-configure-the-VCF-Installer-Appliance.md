@@ -21,7 +21,7 @@ SSH into the appliance with ```ssh vcf@<vcf_installer-appliance> ```and run
 
 ``` tail -f /var/log/vmware/vcf/domainmanager/domainmanager.log ```
 
-Please be aware that even if the UI part of the deployment is displayed in the VCF Installer appliance, the deployment tasks and the deployment logfiles will be handed over to the SDDC Appliance once the SDDC Manager is operational. After the handover the deployment log file of the SDDC Manager needs to be consulted (same name and location)
+Please be aware that even if the UI part of the deployment is displayed in the VCF Installer appliance, the deployment tasks and the deployment logfiles will be handed over to the SDDC Appliance once the SDDC Manager is operational. After the handover the deployment log file of the SDDC Manager needs to be consulted (same name and location, but different appliance)
 
 <img width="1470" height="363" alt="image" src="https://github.com/user-attachments/assets/0ad0d38e-8ae0-476f-a7b1-f5ac0b9ce46b" />
 
