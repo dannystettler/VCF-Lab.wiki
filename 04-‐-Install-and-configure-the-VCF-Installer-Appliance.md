@@ -1,3 +1,5 @@
+# Install
+
 Deploy the OVA from the depot path /PROD/COMP/SDDC_MANAGER_VCF
 Use THIN as diskmode and make sure the DNS and NTP Setting are correct and the hostname can be DNS resolved in both ways.
 
@@ -10,5 +12,11 @@ then
 echo "lcm.depot.adapter.httpsEnabled=false" >> /opt/vmware/vcf/lcm/lcm-app/conf/application-prod.properties
 systemctl restart lcm
 ```
+
+
+# Monitoring a Deployment
+
+
+``` tail -f /var/log/vmware/vcf/domainmanager/domainmanager.log ```
 
 
