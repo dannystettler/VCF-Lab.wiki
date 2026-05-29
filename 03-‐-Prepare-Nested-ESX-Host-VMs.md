@@ -14,7 +14,7 @@ Host running the nested ESX VMs must have:
 
 # Create VM Object
 - Guest OS: Other - VMware ESXi 8.0 or later
-- CPU: 12
+- CPU: 12 (when using VCFA: 24)
   - Hardware virtualization: activate Expose hardware assisted virtualization to the guest OS
 - Memory: 96 GB
 - Harddisk:
